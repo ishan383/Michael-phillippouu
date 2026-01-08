@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael Philippou | Science-Backed Body Transformation Coach</title>
+    <meta name="description" content="Transform your body through science-backed fat loss and muscle building. Personalized online coaching with proven results.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #ffffff;
+            background: #0a0a0a;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(10, 10, 10, 0.95);
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.4em;
+            font-weight: 800;
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-button {
+            background: #3b82f6;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 0.95em;
+        }
+
+        .nav-button:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            padding: 140px 30px 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.15) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(59, 130, 246, 0.2);
+            color: #60a5fa;
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            font-weight: 600;
+        }
+
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 25px;
+            font-weight: 900;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+
+        .hero h1 .gradient-text {
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 18px 45px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            margin: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-button:hover {
+            background: #2563eb;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .cta-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* Stats Section */
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 3em;
+            font-weight: 900;
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .stat-label {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 1em;
+            margin-top: 5px;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 100px 30px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2em;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+        /* Services Section */
+        .services {
+            background: #0a0a0a;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: rgba(59, 130, 246, 0.05);
+            padding: 40px 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            background: rgba(59, 130, 246, 0.1);
+            transform: translateY(-5px);
+            border-color: rgba(59, 130, 246, 0.4);
+        }
+
+        .service-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .service-card p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.7;
+        }
+
+        /* Approach Section */
+        .approach {
+            background: linear-gradient(135deg, #1a1a2e 0%, #0a0a0a 100%);
+        }
+
+        .approach-grid {
+            display: grid;
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .approach-item {
+            background: rgba(59, 130, 246, 0.05);
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 30px;
+            align-items: start;
+            transition: all 0.3s ease;
+        }
+
+        .approach-item:hover {
+            background: rgba(59, 130, 246, 0.1);
+            border-color: rgba(59, 130, 246, 0.3);
+        }
+
+        .approach-number {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            color: white;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2em;
+            font-weight: 900;
+        }
+
+        .approach-content h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .approach-content p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.7;
+            font-size: 1.05em;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            background: #0a0a0a;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .benefit-item {
+            background: rgba(59, 130, 246, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            display: flex;
+            align-items: start;
+            gap: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-item:hover {
+            background: rgba(59, 130, 246, 0.1);
+            transform: translateX(5px);
+        }
+
+        .benefit-icon {
+            font-size: 2em;
+            flex-shrink: 0;
+        }
+
+        .benefit-content h3 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .benefit-content p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+        }
+
+        /* Transformation Section */
+        .transformations {
+            background: linear-gradient(135deg, #1a1a2e 0%, #0a0a0a 100%);
+        }
+
+        .transformation-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .transformation-card {
+            background: rgba(59, 130, 246, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .transformation-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(59, 130, 246, 0.4);
+        }
+
+        .transformation-image {
+            width: 100%;
+            height: 350px;
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5em;
+            font-weight: 700;
+        }
+
+        .transformation-details {
+            padding: 30px;
+        }
+
+        .transformation-details h3 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .transformation-details p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.7;
+        }
+
+        /* About Section */
+        .about {
+            background: #0a0a0a;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-content p {
+            font-size: 1.15em;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 25px;
+        }
+
+        .highlight-box {
+            background: rgba(59, 130, 246, 0.15);
+            border-left: 4px solid #3b82f6;
+            padding: 30px;
+            margin: 40px 0;
+            border-radius: 10px;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            font-size: 1.2em;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .credentials {
+            display: grid;
+            gap: 15px;
+            margin-top: 40px;
+        }
+
+        .credential-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: rgba(59, 130, 246, 0.05);
+            border-radius: 10px;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+        }
+
+        .credential-icon {
+            font-size: 1.5em;
+        }
+
+        .credential-text {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.05em;
+        }
+
+        /* CTA Section */
+        .final-cta {
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            text-align: center;
+            padding: 100px 30px;
+        }
+
+        .final-cta h2 {
+            font-size: 3em;
+            margin-bottom: 25px;
+            font-weight: 900;
+        }
+
+        .final-cta p {
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            color: rgba(255, 255, 255, 0.95);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        .final-cta .cta-button {
+            background: white;
+            color: #3b82f6;
+            font-size: 1.2em;
+            padding: 20px 50px;
+        }
+
+        .final-cta .cta-button:hover {
+            background: #f3f4f6;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: #000000;
+            padding: 60px 30px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .social-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 1.1em;
+            transition: color 0.3s ease;
+            font-weight: 600;
+        }
+
+        .social-links a:hover {
+            color: #3b82f6;
+        }
+
+        footer p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.95em;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2em;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1em;
+            }
+
+            .section-title {
+                font-size: 2em;
+            }
+
+            .stats {
+                gap: 30px;
+            }
+
+            .stat-number {
+                font-size: 2em;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .approach-item {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .final-cta h2 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">MICHAEL PHILIPPOU</div>
+                <a href="#apply" class="nav-button">START NOW</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Science-Backed Transformation</div>
+            <h1>Sculpt Your <span class="gradient-text">Ideal Physique</span> Through Science</h1>
+            <p class="subtitle">Transform your body with evidence-based fat loss and muscle-building strategies. Personalized coaching that delivers real, sustainable results.</p>
+            <a href="#apply" class="cta-button">Apply for Coaching</a>
+            <a href="#approach" class="cta-button cta-secondary">Learn My Method</a>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">23.3K+</div>
+                    <div class="stat-label">Community Strong</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">555+</div>
+                    <div class="stat-label">Transformations</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Science-Backed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Training Specializations</h2>
+            <p class="section-subtitle">Comprehensive coaching across multiple disciplines to help you achieve your ideal physique</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏋️</div>
+                    <h3>Strength Training</h3>
+                    <p>Build functional strength and muscle mass with progressive overload and proper form.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🤸</div>
+                    <h3>Calisthenics</h3>
+                    <p>Master bodyweight movements for impressive strength and muscle control.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🏃</div>
+                    <h3>Cardio & Conditioning</h3>
+                    <p>Optimize cardiovascular health and endurance without sacrificing muscle.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🚴</div>
+                    <h3>Cycling Programs</h3>
+                    <p>Low-impact conditioning that complements your strength training perfectly.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🍽️</div>
+                    <h3>Nutrition Coaching</h3>
+                    <p>Science-based nutrition strategies for fat loss and muscle growth.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Progress Tracking</h3>
+                    <p>Data-driven approach to monitor and optimize your transformation journey.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach Section -->
+    <section class="approach" id="approach">
+        <div class="container">
+            <h2 class="section-title">My Coaching Approach</h2>
+            <p class="section-subtitle">A systematic, science-backed methodology that delivers consistent, sustainable results</p>
+            
+            <div class="approach-grid">
+                <div class="approach-item">
+                    <div class="approach-number">1</div>
+                    <div class="approach-content">
+                        <h3>Comprehensive Assessment</h3>
+                        <p>We start with a deep dive into your current physique, lifestyle, training history, and goals. This data forms the foundation of your personalized program.</p>
+                    </div>
+                </div>
+                
+                <div class="approach-item">
+                    <div class="approach-number">2</div>
+                    <div class="approach-content">
+                        <h3>Custom Program Design</h3>
+                        <p>Based on your assessment, I create a tailored training and nutrition plan that fits your schedule, preferences, and body type.</p>
+                    </div>
+                </div>
+                
+                <div class="approach-item">
+                    <div class="approach-number">3</div>
+                    <div class="approach-content">
+                        <h3>Progressive Implementation</h3>
+                        <p>You'll receive detailed workout programs, nutrition guidelines, and supplement protocols with video demonstrations and written instructions.</p>
+                    </div>
+                </div>
+
+                <div class="approach-item">
+                    <div class="approach-number">4</div>
+                    <div class="approach-content">
+                        <h3>Weekly Optimization</h3>
+                        <p>We monitor your biofeedback and progress weekly, making precise adjustments to your protocol to ensure you never hit a plateau.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformations -->
+    <section class="transformations">
+        <div class="container">
+            <h2 class="section-title">Real Results</h2>
+            <p class="section-subtitle">Evidence of what science-backed coaching can achieve</p>
+            <div class="transformation-showcase">
+                <div class="transformation-card">
+                    <div class="transformation-image">Before & After</div>
+                    <div class="transformation-details">
+                        <h3>Fat Loss Phase</h3>
+                        <p>12-week transformation focusing on aggressive fat loss while maintaining muscle mass through high-protein dieting and heavy lifting.</p>
+                    </div>
+                </div>
+                <div class="transformation-card">
+                    <div class="transformation-image">Before & After</div>
+                    <div class="transformation-details">
+                        <h3>Muscle Building</h3>
+                        <p>24-week lean bulk phase. Significant strength gains across all compound lifts with minimal body fat accumulation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta" id="apply">
+        <div class="container">
+            <h2>Ready to Transform?</h2>
+            <p>I only take on a limited number of clients to ensure the highest quality of coaching. Apply today to secure your spot.</p>
+            <a href="#" class="cta-button">Apply for Coaching</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+                <a href="#">TikTok</a>
+            </div>
+            <p>&copy; 2024 Michael Philippou Coaching. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
